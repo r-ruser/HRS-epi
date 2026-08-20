@@ -1,0 +1,22 @@
+# =============================================================================
+# HRS Frailty Epidemiology 2026 Methods Project
+# Path Configuration
+# =============================================================================
+# Generated: 2026-08-20
+# Data source: Health and Retirement Study (HRS), USA
+
+raw_data_root: "E:/公共数据库/7国老年数据库/HRS_USA"
+project_root: "E:/公共数据库/7国老年数据库/HRS_FRAILTY_2026_METHODS"
+
+# Primary data files (locally available)
+rand_hrs_longitudinal: "E:/公共数据库/7国老年数据库/HRS_USA/randhrs1992_2022v1.dta"
+harmonized_hrs: "E:/公共数据库/7国老年数据库/HRS_USA/H_HRS_d.dta"
+rand_codebook: "E:/公共数据库/7国老年数据库/HRS_USA/randhrs1992_2022v1.pdf"
+harmonized_codebook: "E:/公共数据库/7国老年数据库/HRS_USA/Harmonized HRS D 1992-2021.pdf"
+harmonized_do_file: "E:/公共数据库/7国老年数据库/HRS_USA/H_HRS_long.do"
+
+# R path (use forward slashes)
+r_raw_data_root: "E:/公共数据库/7国老年数据库/HRS_USA"
+
+# Note: All R code should use forward slashes to avoid Windows backslash issues
+# Example: raw_data_root <- "E:/公共数据库/7国老年数据库/HRS_USA"

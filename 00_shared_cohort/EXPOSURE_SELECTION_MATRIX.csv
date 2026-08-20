@@ -1,0 +1,24 @@
+variable_availability,number_of_waves,modifiable,temporal_ordering,measurement_quality,missingness,positivity,frailty_relevance,suitability_for_12_methods,overall_rank,notes
+Physical activity,7 (waves 9-15 in Harmonized),YES,YES (prospective waves),MODERATE (self-report composite),MODERATE,GOOD,VERY HIGH (core Fried component),HIGH,1,Best candidate for primary exposure; only available in Harmonized file waves 9-15; directly maps to Fried frailty phenotype
+Walking speed,15 (all waves in RAND; waves 7-15 Harmonized),PARTIALLY (can improve with training),YES (timed walk at each wave),HIGH (objective timed measurement),LOW (test not completed by some),GOOD,VERY HIGH (Fried slowness component),HIGH,2,Objective measure available all waves; key Fried component; also outcome and mediator
+BMI / Weight,15 (self-reported all waves; measured waves 8-16),YES,YES,MODERATE (self-report bias; measured better),LOW,GOOD,HIGH (Fried shrinking component),MODERATE,3,Available all waves self-reported; measured in subsample only; overweight/obesity linked to frailty paradox
+Depression (CES-D),15 (all waves in RAND),YES,YES,MODERATE (self-report),LOW,GOOD,HIGH (Fried exhaustion proxy; FI deficit),HIGH,4,Excellent longitudinal coverage; CES-D available all waves; both exposure and component of frailty
+Cognition (total score),14 (waves 3-16),PARTIALLY (cognitive training uncertain),YES,MODERATE (screening battery),LOW,GOOD,HIGH (FI deficit; frailty contributor),HIGH,5,Strong predictor; available most waves; both exposure and FI component
+Smoking status,15 (all waves),YES,YES,HIGH (self-report),LOW,GOOD,HIGH (health behavior),MODERATE,6,Available all waves; important confounder/exposure
+Alcohol use,15 (all waves),YES,YES,MODERATE (self-report),MODERATE,GOOD,MODERATE,MODERATE,7,Available all waves; complex relationship with frailty (J-shaped)
+Wealth (total household),15 (all waves),PARTIALLY (financial planning),YES (longitudinal),MODERATE (imputed for some),MODERATE,GOOD,HIGH (social determinants),HIGH,8,Available all waves; key SES measure; social determinant of frailty
+Income (individual earnings),15 (all waves),PARTIALLY,YES,MODERATE (imputed),MODERATE,GOOD,HIGH (social determinants),MODERATE,9,Available all waves; employment-linked
+Employment status,15 (all waves),YES,YES,HIGH (self-report),LOW,GOOD,MODERATE (retirement transition),MODERATE,10,Available all waves; retirement as exposure
+Social isolation / loneliness,8 (waves 8-15 Harmonized),YES,YES,MODERATE (UCLA scale items),MODERATE,GOOD,VERY HIGH (frailty risk factor),HIGH,11,Only in Harmonized; strong evidence for frailty link; limited waves
+Sleep duration,5 (waves 11-15 Harmonized),YES,YES,MODERATE (self-report),MODERATE,MODERATE,MODERATE,MODERATE,12,Limited waves; sleep-frailty link growing evidence
+Multimorbidity count,15 (derived from chronic disease items),PARTIALLY,YES (incidence),HIGH (derived),LOW,GOOD,HIGH (frailty predictor),HIGH,13,Derived from RAND chronic disease items; available all waves; composite measure
+Pain,14 (waves 1-15 Harmonized),PARTIALLY,YES,MODERATE (self-report),MODERATE,GOOD,HIGH (FI deficit),MODERATE,14,Available most waves; pain-frailty link established
+Sight / Vision,15 (all waves Harmonized),PARTIALLY (corrective surgery),YES,MODERATE (self-report),LOW,GOOD,MODERATE (FI deficit),MODERATE,15,Available all waves; sensory component
+Hearing,15 (all waves Harmonized),PARTIALLY (hearing aids),YES,MODERATE (self-report; audiometry waves 13-14),MODERATE,GOOD,MODERATE (FI deficit),MODERATE,16,Available all waves; audiometry subset waves 13-14
+Breathing difficulty,13 (waves 3-15 Harmonized),PARTIALLY (medication),YES,MODERATE (self-report),LOW,GOOD,MODERATE (FI deficit),MODERATE,17,Available from wave 3; respiratory function
+Grip strength,8 (waves 7-14 Harmonized),PARTIALLY (resistance training),YES,VERY HIGH (objective measurement),HIGH (physical measures subsample only),MODERATE,VERY HIGH (Fried weakness component),HIGH,18,Objective but limited to physical measures subsample; critical for Fried phenotype
+Physical measures (height/weight/waist),9 (waves 8-16 RAND),YES,YES,HIGH (objective measurement),HIGH (subsample),MODERATE,HIGH (body composition),MODERATE,19,Physical measures subsample only; objective measurement
+Growth factor (IGF-1),0 (NOT_AVAILABLE_LOCALLY),N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT_AVAILABLE,Not in local data
+C-reactive protein,0 (NOT_AVAILABLE_LOCALLY),N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT_AVAILABLE,Biomarker file not locally available
+DHEA-S,0 (NOT_AVAILABLE_LOCALLY),N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT_AVAILABLE,Biomarker file not locally available
+Cystatin C,0 (NOT_AVAILABLE_LOCALLY),N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT_AVAILABLE,Biomarker file not locally available

@@ -1,0 +1,51 @@
+deficit_id,domain,dataset,wave,variable,label,raw_coding,FI_coding,missing_rule,retain,reason
+1,Chronic disease,RAND,All (1-16),r{w}hibpe,Hypertension ever diagnosed,0/1,0/1,0 if missing,N/A,YES,High prevalence across all waves; strong age association
+2,Chronic disease,RAND,All (1-16),r{w}diabe,Diabetes ever diagnosed,0/1,0/1,0 if missing,N/A,YES,High prevalence; metabolic component of frailty
+3,Chronic disease,RAND,All (1-16),r{w}cancre,Cancer ever diagnosed,0/1,0/1,0 if missing,N/A,YES,Available all waves; moderate prevalence
+4,Chronic disease,RAND,All (1-16),r{w}lunge,Lung disease ever diagnosed,0/1,0/1,0 if missing,N/A,YES,Available all waves; respiratory component
+5,Chronic disease,RAND,All (1-16),r{w}hearte,Heart disease ever diagnosed,0/1,0/1,0 if missing,N/A,YES,Available all waves; cardiovascular component
+6,Chronic disease,RAND,All (1-16),r{w}stroke,Stroke ever diagnosed,0/1,0/1,0 if missing,N/A,YES,Available all waves; cerebrovascular component
+7,Chronic disease,RAND,All (1-16),r{w}arthre,Arthritis ever diagnosed,0/1,0/1,0 if missing,N/A,YES,High prevalence; mobility-related
+8,Chronic disease,RAND,All (1-16),r{w}psyche,Psychiatric problems ever diagnosed,0/1,0/1,0 if missing,N/A,YES,Available all waves; mental health component
+9,ADL,RAND,All (1-16),r{w}bath,Bathing difficulty,0/1 (with/without help),0/1,1 if any difficulty,N/A,YES,Core ADL item; consistent across waves
+10,ADL,RAND,All (1-16),r{w}dress,Dressing difficulty,0/1 (with/without help),0/1,1 if any difficulty,N/A,YES,Core ADL item; consistent across waves
+11,ADL,RAND,All (1-16),r{w}eat,Eating difficulty,0/1 (with/without help),0/1,1 if any difficulty,N/A,YES,Core ADL item; consistent across waves
+12,ADL,RAND,2-16,r{w}chair,Chair stand difficulty,0/1,0/1,1 if any difficulty,N/A,YES,Available from wave 2 onward; transfers
+13,IADL,RAND,2-16,r{w}money,Money management difficulty,0/1,0/1,1 if any difficulty,N/A,YES,Available from wave 2 onward
+14,IADL,RAND,2-16,r{w}phone,Telephone use difficulty,0/1,0/1,1 if any difficulty,N/A,YES,Available from wave 2 onward
+15,IADL,RAND,3-16,r{w}meals,Meal preparation difficulty,0/1,0/1,1 if any difficulty,N/A,YES,Available from wave 3 onward
+16,IADL,RAND,3-16,r{w}shop,Shopping difficulty,0/1,0/1,1 if any difficulty,N/A,YES,Available from wave 3 onward
+17,Mobility,RAND,All (1-16),r{w}walks,Difficulty walking 100 meters (walk test status),Categorical (completed/refused/could not),0/1 for difficulty,1 if could not complete,N/A,YES,Available all waves; objective mobility
+18,Mobility,RAND,All (1-16),r{w}stoop,Difficulty stooping/kneeling,0/1,0/1,1 if any difficulty,N/A,YES,Available all waves; mobility limitation
+19,Mobility,RAND,All (1-16),r{w}lift,Difficulty lifting/carrying 10 lbs,0/1,0/1,1 if any difficulty,N/A,YES,Available all waves; upper body function
+20,Mobility,RAND,All (1-16),r{w}sit,Difficulty sitting for 2 hours,0/1,0/1,1 if any difficulty,N/A,YES,Available all waves; mobility/endurance
+21,Mobility,RAND,All (1-16),r{w}push,Difficulty pushing/pulling large objects,0/1,0/1,1 if any difficulty,N/A,YES,Available all waves; upper body function
+22,Mobility,RAND,2-16,r{w}jstoop,Joint stooping problem,0/1,0/1,1 if present,N/A,YES,Available from wave 2; joint-related mobility
+23,Mobility,RAND,2-16,r{w}jlift,Joint lifting problem,0/1,0/1,1 if present,N/A,YES,Available from wave 2; joint-related function
+24,Cognition,RAND,All (1-16),r{w}imrc,Immediate word recall score,Numeric (0-20 or 0-10),Binary: 0 if below median / 1 if at or above,1 if below wave-specific median,N/A,YES,Available all waves; core cognitive measure
+25,Cognition,RAND,All (1-16),r{w}dlrc,Delayed word recall score,Numeric (0-20 or 0-10),Binary: 0 if below median / 1 if at or above,1 if below wave-specific median,N/A,YES,Available all waves; memory component
+26,Cognition,RAND,2-16,r{w}ser7,Serial 7 subtraction test,Numeric (0-5),Binary: 0 if below median / 1 if at or above,1 if below wave-specific median,N/A,YES,Available from wave 2; executive function
+27,Cognition,RAND,3-16,r{w}vocab,Vocabulary test score,Numeric,Binary: 0 if below median / 1 if at or above,1 if below wave-specific median,N/A,YES,Available from wave 3; verbal ability
+28,Cognition,RAND,3-16,r{w}cogtot,Total cognition score,Numeric,Continuous recoded to 0-1 scale,N/A,N/A,YES,Available from wave 3; composite cognitive measure
+29,Depression,RAND,All (1-16),r{w}cesd,CES-D total depression score,Numeric (0-8),Binary: 1 if >=3 (clinically meaningful),1 if >=3,N/A,YES,Available all waves; depression severity
+30,Depression,RAND,All (1-16),r{w}depres,Felt depressed (CES-D item),0/1,0/1,1 if yes,N/A,YES,Available all waves; individual CES-D item
+31,Self-rated health,RAND,All (1-16),r{w}hlthlm,Health limits activities,0/1,0/1,1 if yes,N/A,YES,Available all waves; functional impact of health
+32,Sensory,Harmonized,1-15,r{w}sight,Vision self-rating,Categorical (1=excellent to 5=poor),Binary: 1 if fair or poor,1 if fair or poor,N/A,YES,Available all waves
+33,Sensory,Harmonized,1-15,r{w}hearing,Hearing self-rating,Categorical (1=excellent to 5=poor),Binary: 1 if fair or poor,1 if fair or poor,N/A,YES,Available all waves
+34,Pain,Harmonized,1-15,r{w}paina,Any pain in past week,0/1,0/1,1 if yes,N/A,YES,Available all waves
+35,Pain,Harmonized,2-15,r{w}painlv,Pain level,Categorical,0/1 if moderate or severe,1 if moderate or severe,N/A,YES,Available from wave 2
+36,Sleep,Harmonized,11-15,r{w}drsleeptm,Sleep duration (hours),Numeric,0/1 if <6 or >9 hours (extreme),1 if <6 or >9,N/A,YES,Available from wave 11 only; limited longitudinal coverage
+37,BMI,Harmonized,7-14,r{w}mbmi,Measured BMI (physical measures subsample),Numeric (kg/m2),0/1 if <18.5 or >=30,1 if underweight or obese,N/A,YES,Only in physical measures subsample (N smaller)
+38,BMI,RAND,All (1-16),r{w}bmi,Self-reported BMI (kg/m2),Numeric,0/1 if <18.5 or >=30,1 if underweight or obese,N/A,YES,Available all waves but self-reported
+39,Smoking,RAND,All (1-16),r{w}smoken,Currently smoking,0/1,0/1,1 if yes,N/A,YES,Available all waves; health behavior
+40,Drinking,RAND,All (1-16),r{w}drink,Current drinking status,0/1,0/1,1 if heavy drinker (>=5 drinks/day),N/A,YES,Available all waves; health behavior
+41,Breathing,Harmonized,3-15,r{w}breath,Breathing difficulty,0/1,0/1,1 if yes,N/A,YES,Available from wave 3; respiratory function
+42,Breathing,Harmonized,8-15,r{w}sbreath,Shortness of breath,0/1,0/1,1 if yes,N/A,YES,Available from wave 8; respiratory component
+43,Chronic disease treatment,Harmonized,1-15,r{w}rxdiab,Diabetes treatment,0/1,0/1,1 if yes,N/A,YES,Treatment indicator; management of chronic disease
+44,Chronic disease treatment,Harmonized,1-15,r{w}rxheart,Heart disease treatment,0/1,0/1,1 if yes,N/A,YES,Available from wave 3
+45,Chronic disease treatment,Harmonized,1-15,r{w}rxstrok,Stroke treatment,0/1,0/1,1 if yes,N/A,YES,Available all waves
+46,Chronic disease treatment,Harmonized,1-15,r{w}rxarthr,Arthritis treatment,0/1,0/1,1 if yes,N/A,YES,Available all waves
+47,Chronic disease treatment,Harmonized,1-15,r{w}rxlung,Lung disease treatment,0/1,0/1,1 if yes,N/A,YES,Available all waves
+48,Chronic disease treatment,Harmonized,1-11,r{w}rxpsych,Psychiatric treatment,0/1,0/1,1 if yes,N/A,YES,Available from wave 1 to 11
+49,Walking aid,Harmonized,7-14,r{w}walkaid,Walking aid use (walker/cane/wheelchair),0/1,0/1,1 if yes,N/A,YES,Available from wave 7; mobility assistance
+50,Balance,Harmonized,8-11,r{w}balcompl,Balance test completion,0/1,0/1,0 if could not complete,N/A,YES,Available waves 8-11; physical function

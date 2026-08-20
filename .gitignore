@@ -1,0 +1,75 @@
+# =============================================================================
+# HRS Frailty Epidemiology — .gitignore
+# =============================================================================
+# Excludes: data, results, figures, manuscripts, audit artifacts
+# Includes: code only
+# =============================================================================
+
+# --- Raw Data ---
+*.dta
+*.sav
+*.csv
+!00_frailty_definition/*.csv
+!00_shared_cohort/EXPOSURE_SELECTION_MATRIX.csv
+!00_data_dictionary/*.csv
+!00_file_inventory/*.csv
+
+# --- Processed Data (RDS) ---
+*.rds
+
+# --- Results ---
+01_multi_study_data_fusion/05_results/
+02_negative_control_cerf/05_results/
+02_negative_control_cerf/01_data/
+03_triply_robust_estimation/05_results/
+04_longitudinal_modified_treatment_policy/05_results/
+05_causal_meta_analysis/05_results/
+06_multiple_bias_analysis/05_results/
+07_cate_hte_causal_ml/05_results/
+08_causal_discovery_hte/05_results/
+09_constructed_iv_measurement_error/05_results/
+10_truncation_by_death/05_results/
+11_causal_gnn_digital_twin/01_data/
+11_causal_gnn_digital_twin/05_results/
+12_living_dag/05_results/
+00_shared_cohort/*.rds
+FINAL_COMPARISON/*.csv
+
+# --- Figures ---
+*.png
+*.pdf
+*.jpg
+*.svg
+*.tiff
+MANUSCRIPT/figures/
+
+# --- Manuscript ---
+MANUSCRIPT/
+
+# --- Audit ---
+AUDIT_2026_08/
+
+# --- Archive ---
+archive_pre_audit/
+
+# --- R History / Session ---
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+*_cache/
+*_files/
+*.html
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Temp ---
+*.tmp
+*.log
+*_DO_NOT_USE*
+
+# --- Clone temp ---
+audit_repo_temp/
